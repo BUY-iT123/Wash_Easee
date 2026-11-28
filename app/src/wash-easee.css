@@ -130,3 +130,15 @@ input::placeholder { @apply text-mute opacity-100; }
   .toast { animation: fade .25s; }
   @keyframes fade { from { opacity: 0; } }
 }
+
+.payment-details { @apply mt-4; }
+.payment-details .sum { @apply items-start gap-4 text-[.92rem]; }
+.payment-details .sum span { @apply text-right font-semibold; overflow-wrap: anywhere; }
+.payment-number { @apply font-brand-display text-lg font-extrabold tracking-[.04em]; }
+.payment-note { @apply mt-4 rounded-[16px] bg-soft p-3 text-[.88rem] leading-5; }
+.payment-wait { @apply mt-4 grid gap-1.5 rounded-[18px] bg-soft p-4 text-center; }
+.payment-wait b { @apply font-brand-display text-[.95rem] font-extrabold; }
+.payment-wait span { @apply font-brand-display text-lg font-extrabold text-accent; }
+.payment-wait small { @apply text-[.82rem] leading-5 text-mute; }
+.payment-retry { @apply mt-4; }
+.payment-back { @apply mt-5 block min-h-12 text-center font-semibold text-ink underline underline-offset-4; }
