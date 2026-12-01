@@ -77,9 +77,6 @@ section[class~="rounded-card"] h3 { @apply mb-2.5; }
 .step { @apply flex items-center gap-3.5 py-2.5; }
 .step + .step { @apply border-t border-line; }
 .step p { @apply text-[.92rem] text-mute; }
-.fin { @apply bg-accent text-on-accent; }
-.fin h2 { @apply text-on-accent; }
-.fin .mute { @apply mt-2 text-on-accent opacity-75; }
 .cta { @apply fixed bottom-0 left-1/2 z-[15] w-full max-w-[430px] -translate-x-1/2 px-5 py-3.5; padding-bottom: calc(14px + env(safe-area-inset-bottom, 0px)); background: linear-gradient(transparent, var(--bg) 35%); }
 label { @apply mb-1 mt-4 block font-brand-body text-[.88rem] font-semibold; }
 input { @apply min-h-[54px] w-full rounded-input border-[1.5px] border-line bg-card px-4 font-brand-body text-base font-normal text-ink; }
